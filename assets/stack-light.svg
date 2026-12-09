@@ -1,25 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="116" viewBox="0 0 860 116" role="img" aria-label="Stack: Languages (TypeScript, JavaScript, Python, Java, Rust) and Frameworks (React, Next.js, Tailwind CSS)">
-  <rect x="0.5" y="0.5" width="859" height="115" rx="2" fill="#F7F7F5" stroke="#E4E4E7" stroke-width="1"/>
-  <line x1="1" y1="58" x2="859" y2="58" stroke="#E4E4E7" stroke-width="1"/>
-  <line x1="156" y1="1" x2="156" y2="115" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="20" y="33" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.1em" fill="#71717A">LANGUAGES</text>
-  <rect x="176.5" y="15.5" width="95" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="224.0" y="33.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">TypeScript</text>
-  <rect x="282.5" y="15.5" width="91" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="328.0" y="33.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">JavaScript</text>
-  <rect x="384.5" y="15.5" width="73" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="421.0" y="33.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">Python</text>
-  <rect x="468.5" y="15.5" width="57" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="497.0" y="33.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">Java</text>
-  <rect x="536.5" y="15.5" width="57" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="565.0" y="33.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">Rust</text>
-  <text x="840" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#71717A">05</text>
-  <text x="20" y="91" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.1em" fill="#71717A">FRAMEWORKS</text>
-  <rect x="176.5" y="73.5" width="63" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="208.0" y="91.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">React</text>
-  <rect x="250.5" y="73.5" width="71" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="286.0" y="91.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">Next.js</text>
-  <rect x="332.5" y="73.5" width="103" height="27" rx="2" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="384.0" y="91.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="500" fill="#111111">Tailwind CSS</text>
-  <text x="840" y="91" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#71717A">03</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="110" viewBox="0 0 860 110" role="img" aria-label="Stack separated into Languages (TypeScript, JavaScript, Python, Java, Rust) and Frameworks (React, Next.js, Tailwind CSS)">
+  <rect x="0.5" y="0.5" width="493" height="109" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="20" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.1em" fill="#71717A">LANGUAGES</text>
+  <text x="474" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#A1A1AA">05</text>
+  <line x1="20" y1="42.5" x2="474" y2="42.5" stroke="#ECECEF" stroke-width="1"/>
+  <rect x="20.5" y="60.5" width="103" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="33" cy="75.5" r="3.2" fill="#3178C6"/>
+  <text x="42" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">TypeScript</text>
+  <rect x="132.5" y="60.5" width="101" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="145" cy="75.5" r="3.2" fill="#F1E05A"/>
+  <text x="154" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">JavaScript</text>
+  <rect x="242.5" y="60.5" width="81" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="255" cy="75.5" r="3.2" fill="#3572A5"/>
+  <text x="264" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">Python</text>
+  <rect x="332.5" y="60.5" width="67" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="345" cy="75.5" r="3.2" fill="#B07219"/>
+  <text x="354" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">Java</text>
+  <rect x="408.5" y="60.5" width="65" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="421" cy="75.5" r="3.2" fill="#DEA584"/>
+  <text x="430" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">Rust</text>
+  <rect x="508.5" y="0.5" width="351" height="109" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="528" y="29" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.1em" fill="#71717A">FRAMEWORKS</text>
+  <text x="840" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="500" fill="#A1A1AA">03</text>
+  <line x1="528" y1="42.5" x2="840" y2="42.5" stroke="#ECECEF" stroke-width="1"/>
+  <rect x="528.5" y="60.5" width="81" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="541" cy="75.5" r="3.2" fill="#61DAFB"/>
+  <text x="550" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">React</text>
+  <rect x="618.5" y="60.5" width="87" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="631" cy="75.5" r="3.2" fill="#09090B"/>
+  <text x="640" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">Next.js</text>
+  <rect x="714.5" y="60.5" width="125" height="30" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="727" cy="75.5" r="3.2" fill="#38BDF8"/>
+  <text x="736" y="79.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="500" fill="#09090B">Tailwind CSS</text>
 </svg>
